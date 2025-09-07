@@ -1,0 +1,16 @@
+# VS Code
+.vscode/
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# Package management
+packages/
+*.nupkg
+
+# Local files
+*.local
+
+# macOS files
+.DS_Store
